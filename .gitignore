@@ -1,0 +1,8 @@
+__pycache__/
+build/
+dist/
+venv/
+*.onnx
+*.npy
+*.bin
+*.wav
